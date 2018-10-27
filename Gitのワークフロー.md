@@ -5,3 +5,7 @@ developブランチから「日付/内容」のブランチをきり、そこで
 
 # developブランチを初めてローカルに落とすとき
 https://sessan.hatenablog.com/entry/2012/11/04/132746
+
+
+その他 gitの学習資料
+https://github.com/takanabe/introduction-to-git/blob/master/README.md
