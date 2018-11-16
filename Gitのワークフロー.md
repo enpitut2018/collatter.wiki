@@ -26,6 +26,8 @@ $ git checkout origin/1107/understand_rails
 ```
 これでチェックアウトできる．
 
+
+---
 ### 旧参考資料
 #### developブランチを初めてローカルに落とすとき
 https://sessan.hatenablog.com/entry/2012/11/04/132746
